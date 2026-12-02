@@ -1,6 +1,6 @@
 # NoTouchy
 
-Stop people using your unlocked Mac while you're away.
+Punish people using your unlocked Mac while you're away.
 
 NoTouchy is a small menu bar app for when you leave your Mac running something (a build, a download, an AI agent) and don't want anyone bumping the keyboard or mouse. Activate it and physical input is blocked. The first touch gets a full-screen warning; touch again and an alarm plays.
 
